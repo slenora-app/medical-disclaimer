@@ -1,73 +1,136 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Slenora Medical Disclaimer</title>
-  <style>
-    :root {
-      --bg: #f7f8fc;
-      --card: #ffffff;
-      --text: #1d2433;
-      --muted: #5c667a;
-      --line: #dde3ee;
-      --accent: #5563ff;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: Arial, Helvetica, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.65;
-    }
-    .wrap {
-      max-width: 900px;
-      margin: 40px auto;
-      padding: 0 20px;
-    }
-    .card {
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: 16px;
-      padding: 32px;
-      box-shadow: 0 8px 30px rgba(18, 30, 64, 0.06);
-    }
-    h1, h2 { line-height: 1.2; }
-    h1 { margin-top: 0; font-size: 2rem; }
-    h2 { margin-top: 30px; font-size: 1.2rem; }
-    p, li { color: var(--text); }
-    .muted { color: var(--muted); }
-    a { color: var(--accent); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Slenora - Medical Disclaimer</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #2c3e50;
+            background-color: #fafbfd;
+            margin: 0;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+            border: 1px solid #eef2f5;
+        }
+        h1 {
+            font-size: 28px;
+            color: #1a252f;
+            margin-top: 0;
+            border-bottom: 2px solid #e74c3c;
+            padding-bottom: 15px;
+        }
+        h3 {
+            font-size: 18px;
+            color: #2c3e50;
+            margin-top: 30px;
+            margin-bottom: 10px;
+            border-left: 4px solid #e74c3c;
+            padding-left: 10px;
+        }
+        p, li {
+            font-size: 15px;
+            color: #4f5f6f;
+        }
+        .meta-box {
+            background-color: #f8fafd;
+            border: 1px solid #e2eaf2;
+            border-radius: 6px;
+            padding: 15px;
+            margin-bottom: 30px;
+        }
+        .meta-line {
+            margin: 5px 0;
+            font-size: 14px;
+        }
+        .alert-box {
+            background-color: #fdf2f2;
+            border-left: 4px solid #e74c3c;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 0 6px 6px 0;
+        }
+        .alert-box p {
+            margin: 0;
+            color: #922b21;
+            font-weight: 600;
+        }
+        .footer-grid {
+            display: table;
+            width: 100%;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #eef2f5;
+        }
+        .footer-col {
+            display: table-cell;
+            width: 50%;
+            vertical-align: top;
+        }
+        a {
+            color: #3498db;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        @media (max-width: 600px) {
+            body { padding: 15px; }
+            .container { padding: 20px; }
+            .footer-col { display: block; width: 100%; margin-bottom: 15px; }
+        }
+    </style>
 </head>
 <body>
-  <div class="wrap">
-    <div class="card">
-      <h1>Medical Disclaimer</h1>
-      <p class="muted"><strong>App:</strong> Slenora<br><strong>Effective date:</strong> 19 May 2026</p>
+    <div class="container">
+        <h1>Medical Disclaimer</h1>
+        
+        <div class="meta-box">
+            <div class="meta-line"><strong>App:</strong> Slenora</div>
+            <div class="meta-line"><strong>Effective Date:</strong> 19 May 2026</div>
+        </div>
 
-      <p>Slenora is provided for general wellness, informational, and lifestyle purposes only. It is not a medical device and is not intended to diagnose, treat, cure, monitor, or prevent any disease, disorder, or sleep condition.</p>
+        <div class="alert-box">
+            <p>Slenora is provided for general wellness, informational, and lifestyle purposes only. It is not a medical device and is not intended to diagnose, treat, cure, monitor, or prevent any disease, disorder, or medical sleep condition.</p>
+        </div>
 
-      <h2>Not Medical Advice</h2>
-      <p>The information, sleep scores, snoring insights, summaries, and other content shown in Slenora are provided for personal awareness only and do not constitute medical advice, diagnosis, or treatment recommendations.</p>
+        <p>This Medical Disclaimer governs the use of Slenora (the "App"), developed and created by <strong>Ridith Shetty</strong> (the "Developer"), a minor, and legally published, operated, and represented by his parent and legal guardian, <strong>Santhosh Shetty</strong> (the "Publisher"), based in India. By using this App, you accept this disclaimer in full.</p>
 
-      <h2>Not for Emergencies</h2>
-      <p>Slenora must not be relied on for emergency monitoring, urgent health alerts, or medical decision-making. If a user believes they may have a medical emergency, breathing issue, severe sleep problem, or other urgent health concern, they should seek immediate assistance from a qualified healthcare professional or emergency services.</p>
+        <h3>Not Medical Advice</h3>
+        <p>The software metrics, sleep analysis scores, snoring pattern insights, graphical summaries, and any other informational content generated within Slenora are engineered strictly for personal wellness awareness and tracking. They do not constitute, and must never be interpreted as, professional medical advice, clinical diagnoses, or formal treatment recommendations by the Publisher or Developer.</p>
 
-      <h2>No Guarantee of Accuracy</h2>
-      <p>Sleep analysis, snoring detection, and related outputs are estimates generated by software and may not always be accurate, complete, or suitable for every user or situation.</p>
+        <h3>Not for Emergencies</h3>
+        <p>Slenora does not feature automated emergency diagnostics and must not be relied upon for life-critical health monitoring, active clinical oversight, urgent medical notifications, or real-time diagnostic decision-making. If you believe you are experiencing a medical emergency, acute respiratory or breathing issues, severe sudden sleep disorders, or any other urgent health situation, you should immediately contact a qualified healthcare professional or your local emergency response services.</p>
 
-      <h2>Professional Consultation</h2>
-      <p>Users should consult a qualified doctor or other licensed healthcare professional for concerns about snoring, sleep apnea, breathing irregularities, insomnia, fatigue, or any other health condition.</p>
+        <h3>No Guarantee of Accuracy</h3>
+        <p>Sleep analytics and acoustic snoring tracking metrics are estimations generated using software algorithms and consumer-grade hardware. These outputs can be altered by environmental noise, microphone quality, hardware variances, and software limitations. Therefore, we make no guarantees that the data, analysis, or outputs are completely accurate, comprehensive, or universally appropriate for every individual user's physiological context.</p>
 
-      <h2>Use at Your Own Discretion</h2>
-      <p>By using Slenora, the user acknowledges that they are using the app voluntarily and at their own discretion.</p>
+        <h3>Professional Consultation Recommended</h3>
+        <p>You should never alter, delay, disregard, or stop an existing medical treatment plan based upon data delivered by Slenora. Always consult a licensed doctor, pulmonologist, sleep specialist, or other qualified healthcare provider if you have underlying medical concerns regarding chronic snoring, obstructive sleep apnea, night-time breathing irregularities, insomnia, persistent daytime fatigue, or any other health condition.</p>
 
-      <h2>Contact</h2>
-      <p>Ridith Shetty<br>India<br><a href="mailto:slenora.app@gmail.com">slenora.app@gmail.com</a></p>
+        <h3>Use at Your Own Discretion</h3>
+        <p>By engaging with Slenora, you explicitly acknowledge and agree that your utilization of the App's tracking features and reliance on any insights provided is entirely voluntary, safe to do so under your own physical discretion, and conducted completely at your own risk.</p>
+
+        <h3>Contact Information</h3>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <p><strong>Legal Representative / Publisher:</strong><br>Santhosh Shetty</p>
+                <p><strong>Developer:</strong><br>Ridith Shetty</p>
+            </div>
+            <div class="footer-col">
+                <p><strong>Location:</strong><br>India</p>
+                <p><strong>Email:</strong><br><a href="mailto:slenora.app@gmail.com">slenora.app@gmail.com</a></p>
+            </div>
+        </div>
     </div>
-  </div>
 </body>
 </html>
